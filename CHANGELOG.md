@@ -1,3 +1,9 @@
+## [1.0.1](https://github.com/benedfit/harry-media/compare/v1.0.0...v1.0.1) (2026-12-21)
+
+### Bug Fixes
+
+* **deps:** update dependency @newhighsco/press-start to v2.11.1 ([#101](https://github.com/benedfit/harry-media/issues/101)) ([4e64176](https://github.com/benedfit/harry-media/commit/4e6417663568a7bf0ff8ade6bb3b8cdc60dade7b))
+
 ## 1.0.0 (2026-12-21)
 
 ### Bug Fixes
