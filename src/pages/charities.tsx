@@ -6,6 +6,7 @@ import PageContainer from '~components/PageContainer'
 import Section from '~components/Section'
 import fourSrc from '~images/4.jpg'
 import oddballsFoundationLogo from '~images/oddballs-foundation.webp'
+import refugeeActionLogo from '~images/refugee-action.webp'
 
 const meta = { title: 'Charities' }
 
@@ -22,7 +23,7 @@ const CharitiesPage: NextPage = () => (
             priority: true,
             children: (
               <p>
-                Price has done quite allot of work for The Oddballs Foundation
+                Price has done quite a lot of work for The Oddballs Foundation
                 over the years. In 2020 Price supported and raise money for a
                 The Oddballs “Check Yourself” campaign which taught men to
                 understand what is normal and how to properly check for
@@ -42,6 +43,24 @@ const CharitiesPage: NextPage = () => (
                 affected by cancer. Price has donated signed match kit and
                 shirts for fundraising auctions, and helped forge an official
                 charity partnership with Rugby Against Cancer.
+              </p>
+            )
+          },
+          {
+            heading: 'Refugee Action',
+            image: refugeeActionLogo,
+            logo: true,
+            priority: true,
+            children: (
+              <p>
+                The London Half Marathon has been ran by Price for 3 years in a
+                row now. Refugee Action seeks to raise money to offer expert
+                advice to people trying to move through the asylum process and
+                helps people settle into new homes and communities along with
+                helping children get into full time education and suitable
+                healthcare. Price’s fundraising and personal donations resulting
+                in him buying an estate to help accommodate those Refugee Action
+                seek to help.
               </p>
             )
           }
