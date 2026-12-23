@@ -1,3 +1,9 @@
+## [1.0.2](https://github.com/benedfit/harry-media/compare/v1.0.1...v1.0.2) (2026-12-23)
+
+### Bug Fixes
+
+* **deps:** update dependency sass to v2.3.0 ([#102](https://github.com/benedfit/harry-media/issues/102)) ([6775171](https://github.com/benedfit/harry-media/commit/67751711f44ddfab51b6a34f7aaa7d398d8e150e))
+
 ## [1.0.1](https://github.com/benedfit/harry-media/compare/v1.0.0...v1.0.1) (2026-12-21)
 
 ### Bug Fixes
